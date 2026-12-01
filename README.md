@@ -192,7 +192,7 @@ Each listed version passed patching and verification. Other versions may fail to
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v0.3.12](../../releases/tag/v0.3.12)**&nbsp;&nbsp;•&nbsp;&nbsp;19 patches total
+> **[v0.3.13](../../releases/tag/v0.3.13)**&nbsp;&nbsp;•&nbsp;&nbsp;19 patches total
 <details>
 <summary>📦 Anytype&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -334,7 +334,7 @@ Each listed version passed patching and verification. Other versions may fail to
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Orca font and bot pictures](#orca-font-and-bot-pictures) | Choose a system, installed or imported font in Settings > Appearance > Font, and see each bot's picture on Home. Code and icon fonts keep their faces. |  |
+| [Orca font and bot pictures](#orca-font-and-bot-pictures) | Choose a system, installed or imported font in Settings > Appearance > Font, and see each bot's picture on Home and in its notifications. Code and icon fonts keep their faces. |  |
 
 </details>
 
