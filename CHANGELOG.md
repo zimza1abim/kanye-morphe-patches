@@ -1,3 +1,10 @@
+## [0.4.0](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.3.16...v0.4.0) (2026-12-04)
+
+### ✨ New Features
+
+* Brave Nightly support and search engine icons
+
+
 ## [0.3.16](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.3.15...v0.3.16) (2026-12-03)
 
 ### 🚀 Updated App Support
