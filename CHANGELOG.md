@@ -1,3 +1,10 @@
+## [0.4.1](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.4.0...v0.4.1) (2026-12-04)
+
+### 🚀 Updated App Support
+
+* add Notesnook 3.4.18 settings adapter
+
+
 ## [0.4.0](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.3.16...v0.4.0) (2026-12-04)
 
 ### ✨ New Features
