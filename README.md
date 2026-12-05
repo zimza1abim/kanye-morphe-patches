@@ -182,7 +182,7 @@ Each listed version passed patching and verification. Other versions may fail to
 | Titanium Browser | `io.github.jqssun.helium` | `158.0.8127.42` `158.0.8127.92` `158.0.8127.107` |
 | Bare Browser | `org.barebrowser` | `2.0.8` `2.0.9` `2.0.10` |
 | Bitwarden | `com.x8bit.bitwarden` | `2026.10.1` `2026.11.1` |
-| Brave Browser | `com.brave.browser` | `1.100.56` `1.100.58` `1.100.59` |
+| Brave Browser | `com.brave.browser` | `1.100.58` `1.100.59` `1.101.62` |
 | Brave Nightly | `com.brave.browser_nightly` | Any version |
 | Joplin | `net.cozic.joplin` | `3.7.10` `3.7.11` `3.7.12` |
 | Notesnook | `com.streetwriters.notesnook` | `3.4.16` `3.4.17` `3.4.18` |
@@ -196,7 +196,7 @@ Each listed version passed patching and verification. Other versions may fail to
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v0.4.1](../../releases/tag/v0.4.1)**&nbsp;&nbsp;•&nbsp;&nbsp;24 patches total
+> **[v0.4.2](../../releases/tag/v0.4.2)**&nbsp;&nbsp;•&nbsp;&nbsp;24 patches total
 <details>
 <summary>📦 Anytype&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -271,7 +271,7 @@ Each listed version passed patching and verification. Other versions may fail to
 
 **🎯 Supported versions:**
 
-| 1.100.56 | 1.100.58 | 1.100.59 |
+| 1.100.58 | 1.100.59 | 1.101.62 |
 | :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |

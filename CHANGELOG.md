@@ -1,3 +1,10 @@
+## [0.4.2](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.4.1...v0.4.2) (2026-12-05)
+
+### 🚀 Updated App Support
+
+* support Brave 1.101.62
+
+
 ## [0.4.1](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.4.0...v0.4.1) (2026-12-04)
 
 ### 🚀 Updated App Support
