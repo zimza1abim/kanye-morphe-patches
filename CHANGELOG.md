@@ -1,3 +1,10 @@
+## [0.4.3](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.4.2...v0.4.3) (2026-12-05)
+
+### 🚀 Updated App Support
+
+* morphe-patcher 2.8.2 and patches plugin 2.1.2
+
+
 ## [0.4.2](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.4.1...v0.4.2) (2026-12-05)
 
 ### 🚀 Updated App Support
