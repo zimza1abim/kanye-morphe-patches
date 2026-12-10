@@ -1,3 +1,11 @@
+## [0.5.2](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.5.1...v0.5.2) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* locate the tab close undo bar on Titanium 159
+* match the browser controls constraint on Chromium 160 nightlies
+
+
 ## [0.5.1](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.5.0...v0.5.1) (2026-12-10)
 
 ### 🐛 Bug Fixes
