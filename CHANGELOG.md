@@ -1,3 +1,10 @@
+## [0.5.1](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.5.0...v0.5.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* support Brave 1.101.63 and document dark theme colors
+
+
 ## [0.5.0](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.4.6...v0.5.0) (2026-12-10)
 
 ### ✨ New Features
