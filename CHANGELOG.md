@@ -1,3 +1,10 @@
+## [0.5.0](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.4.6...v0.5.0) (2026-12-10)
+
+### ✨ New Features
+
+* add Brave dark theme colors and show the selected font
+
+
 ## [0.4.6](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.4.5...v0.4.6) (2026-12-09)
 
 ### 🚀 Updated App Support
