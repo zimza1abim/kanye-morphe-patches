@@ -1,3 +1,10 @@
+## [0.5.4](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.5.3...v0.5.4) (2026-12-11)
+
+### 🚀 Updated App Support
+
+* support Titanium 159.0.8154.58
+
+
 ## [0.5.3](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.5.2...v0.5.3) (2026-12-10)
 
 ### 🐛 Bug Fixes
