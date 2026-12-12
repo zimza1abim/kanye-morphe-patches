@@ -1,3 +1,10 @@
+## [0.5.6](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.5.5...v0.5.6) (2026-12-12)
+
+### 🚀 Updated App Support
+
+* support Bitwarden 2026.12.0
+
+
 ## [0.5.5](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.5.4...v0.5.5) (2026-12-12)
 
 ### 🚀 Updated App Support
