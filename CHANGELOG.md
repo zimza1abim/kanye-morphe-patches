@@ -1,3 +1,10 @@
+## [0.5.7](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.5.6...v0.5.7) (2026-12-12)
+
+### 🐛 Bug Fixes
+
+* keep icon ligature fonts in Brave custom webpage fonts
+
+
 ## [0.5.6](https://github.com/zimza1abim/kanye-morphe-patches/compare/v0.5.5...v0.5.6) (2026-12-12)
 
 ### 🚀 Updated App Support
